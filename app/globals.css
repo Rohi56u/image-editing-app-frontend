@@ -1,0 +1,70 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #0a0a0a;
+  --foreground: #00ff00;
+  --primary: #00ff00;
+  --secondary: #ff0080;
+  --accent: #0080ff;
+  --muted: #1a1a1a;
+  --border: #333333;
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: 'Courier New', monospace;
+  line-height: 1.6;
+}
+
+.cyber-border {
+  border: 1px solid var(--primary);
+  box-shadow: 0 0 10px rgba(0, 255, 0, 0.3);
+}
+
+.cyber-button {
+  background: transparent;
+  border: 1px solid var(--primary);
+  color: var(--primary);
+  padding: 0.5rem 1rem;
+  transition: all 0.3s ease;
+}
+
+.cyber-button:hover {
+  background: var(--primary);
+  color: var(--background);
+  box-shadow: 0 0 20px rgba(0, 255, 0, 0.5);
+}
+
+.cyber-input {
+  background: var(--muted);
+  border: 1px solid var(--border);
+  color: var(--foreground);
+  padding: 0.5rem;
+}
+
+.cyber-input:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 5px rgba(0, 255, 0, 0.3);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--muted);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--primary);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--secondary);
+}
